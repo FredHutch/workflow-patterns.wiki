@@ -2,7 +2,9 @@ Welcome to the workflow patterns wiki!
 
 [Getting Started](https://github.com/FredHutch/workflow-patterns/blob/master/README.md)
 
-[Adding a Pattern](https://github.com/FredHutch/workflow-patterns/issues)
+[Join the Team](https://github.com/FredHutch/workflow-patterns/issues/1)
+
+[Contribute a Pattern](https://github.com/FredHutch/workflow-patterns/issues/new?assignees=&labels=enhancement&template=add-new-module.md&title=Tool+name+%28category+name%29)
 
 ## Categories
 
