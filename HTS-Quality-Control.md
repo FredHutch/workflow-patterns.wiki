@@ -3,3 +3,7 @@ Functions for performing fundamental quality control on short genomic fragment d
 ### Illumina Barcodes:
 
  - [Barcodecop](https://github.com/FredHutch/workflow-patterns/wiki/Barcodecop-(HTS-Quality-Control))
+
+### Illumina Adapters:
+
+ - [Cutadapt](https://github.com/FredHutch/workflow-patterns/wiki/Cutadapt-(HTS-Quality-Control))
