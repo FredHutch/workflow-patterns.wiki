@@ -1,0 +1,1 @@
+Functions for assembling genome sequences from shorter genome fragments.
